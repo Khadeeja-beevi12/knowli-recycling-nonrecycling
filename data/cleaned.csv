@@ -1,0 +1,682 @@
+item,recyclable,synthetic
+newspaper,1,False
+cardboard box,1,False
+glass bottle,1,False
+glass jar,1,False
+aluminium can,1,False
+steel can,1,False
+plastic water bottle,1,False
+plastic milk bottle,1,False
+plastic detergent bottle,1,False
+plastic shampoo bottle,1,False
+office paper,1,False
+notebook paper,1,False
+magazine,1,False
+paperback book,1,False
+paper envelope,1,False
+cereal box,1,False
+paper egg carton,1,False
+metal food tin,1,False
+aluminium foil (clean),1,False
+metal lid,1,False
+pet juice bottle,1,False
+plastic food container (clean),1,False
+glass sauce bottle,1,False
+glass beverage bottle,1,False
+cardboard tube,1,False
+paper bag (clean),1,False
+steel drink can,1,False
+aluminium food tray (clean),1,False
+plastic bucket,1,False
+plastic crate,1,False
+paper catalogue,1,False
+paper leaflet,1,False
+clean mailing box,1,False
+metal paint can (empty),1,False
+plastic oil bottle (clean),1,False
+hdpe plastic container,1,False
+pp plastic container,1,False
+clean paper packaging,1,False
+corrugated cardboard,1,False
+metal beverage can,1,False
+clean plastic packaging,1,False
+paper file cover,1,False
+aluminium tray,1,False
+plastic milk jug,1,False
+empty aerosol can,1,False
+glass food jar,1,False
+clean paper cup (where accepted),1,False
+plastic food tub (clean),1,False
+paperboard packaging,1,False
+metal container,1,False
+plastic detergent container,1,False
+aluminium beverage bottle,1,False
+steel biscuit tin,1,False
+clean milk carton,1,False
+pet soft drink bottle,1,False
+hdpe water container,1,False
+pp storage box,1,False
+glass jam jar,1,False
+glass pickle jar,1,False
+glass medicine bottle (non-hazardous),1,False
+aluminium cooking tray,1,False
+steel storage container,1,False
+metal bottle cap,1,False
+clean paper wrapping,1,False
+corrugated shipping box,1,False
+paper shopping bag,1,False
+clean paperboard box,1,True
+old textbook,1,False
+old magazine,1,False
+clean paper folder,1,False
+paper gift bag,1,False
+clean paper calendar,1,False
+pet mineral water bottle,1,False
+hdpe detergent can,1,False
+pp food storage container,1,False
+aluminium drink can,1,False
+steel vegetable can,1,False
+metal cooking-oil tin (empty),1,False
+glass honey jar,1,False
+glass coconut-oil bottle,1,False
+clean glass sauce container,1,False
+clean plastic laundry bottle,1,False
+plastic storage bucket,1,False
+plastic household container,1,False
+clean plastic shampoo bottle,1,False
+plastic handwash bottle,1,False
+plastic water dispenser bottle,1,False
+clean hdpe pipe,1,False
+aluminium scrap sheet,1,False
+copper wire,1,False
+brass fitting,1,False
+steel utensil,1,False
+iron rod,1,False
+stainless steel spoon,1,False
+aluminium saucepan,1,False
+steel food container,1,False
+copper pipe,1,False
+brass tap,1,False
+metal cabinet,1,False
+clean metal sheet,1,False
+old aluminium ladder,1,False
+newspaper bundle,1,False
+clean printing paper,1,False
+clean drawing paper,1,False
+clean chart paper,1,False
+paper notebook,1,False
+clean kraft paper,1,False
+paper packaging insert,1,False
+clean paperboard sleeve,1,True
+cardboard separator,1,False
+clean paper tube,1,False
+paper mailing envelope,1,False
+paper document folder,1,False
+clean paper poster,1,False
+clean paper labels,1,False
+paper instruction manual,1,False
+clean paper tissue box,1,False
+paper medicine carton,1,False
+clean cardboard shoe box,1,False
+clean cardboard toy box,1,False
+paperboard food tray (clean),1,False
+clean paper takeaway bag,1,False
+pet cooking-oil bottle (clean),1,False
+pet cosmetic bottle (accepted locally),1,False
+hdpe shampoo bottle,1,False
+hdpe conditioner bottle,1,False
+pp yoghurt tub (clean),1,False
+pp butter container (clean),1,False
+pp ice-cream tub (clean),1,False
+pet clear food tray (accepted locally),1,False
+hdpe cleaning-liquid bottle,1,False
+pp reusable food box,1,False
+plastic plant pot (accepted locally),1,False
+plastic storage crate,1,False
+plastic laundry basket (accepted locally),1,False
+plastic watering can,1,False
+plastic bottle cap (accepted locally),1,False
+plastic detergent cap,1,False
+pet packaging container,1,False
+hdpe plastic drum (clean),1,False
+pp plastic drum (clean),1,False
+clean plastic pallet,1,False
+clear pet packaging,1,False
+clean plastic takeaway container,1,False
+glass drinking bottle,1,False
+glass beverage jar,1,False
+clear glass container,1,False
+green glass bottle,1,False
+brown glass bottle,1,False
+glass perfume bottle (empty),1,False
+glass candle jar (clean),1,False
+glass spice jar,1,False
+glass jam container,1,False
+glass sauce container,1,False
+glass olive-oil bottle,1,False
+glass pickle container,1,False
+glass laboratory bottle (decontaminated),1,False
+aluminium food can,1,False
+aluminium baking tray (clean),1,False
+aluminium scrap,1,False
+steel beverage can,1,False
+steel food tin (empty),1,False
+iron scrap,1,False
+copper plumbing pipe,1,False
+brass plumbing fitting,1,False
+stainless steel cookware,1,False
+metal cooking pot,1,False
+metal door handle,1,False
+metal shelf,1,False
+steel chain,1,False
+aluminium window frame,1,False
+copper sheet,1,False
+brass valve,1,False
+steel nuts and bolts,1,False
+iron gate scrap,1,False
+aluminium radiator,1,False
+clean metal wire,1,False
+clean metal canister,1,False
+steel lunch box,1,False
+aluminium cookware,1,False
+clean metal utensil,1,False
+steel water bottle,1,False
+clean cardboard carton,1,False
+clean newspaper sheets,1,False
+clean office envelopes,1,False
+clean paperboard tube,1,True
+clean paper wrapping sheet,1,False
+clean kraft envelope,1,False
+clean cardboard partition,1,False
+clean corrugated sheet,1,False
+clean paper gift wrap,1,False
+clean paper calendar sheets,1,False
+clean paper bags,1,False
+clean cardboard folders,1,False
+clean paper brochures,1,False
+clean paper posters,1,False
+clean paper notebooks,1,False
+clean paper documents,1,False
+clean paper packaging inserts,1,False
+clean paperboard dividers,1,True
+clean cardboard tubes,1,False
+clean paperboard cartons,1,True
+clean paper sleeves,1,False
+clean paper envelopes,1,False
+clean paper tags,1,False
+clean paperboard packaging,1,True
+clean cardboard boxes,1,False
+clean paperboard trays,1,True
+clean paperboard containers,1,True
+clean paperboard separators,1,True
+clean cardboard reels,1,False
+clean paper shopping bags,1,False
+clean paper sacks,1,False
+clean cardboard displays,1,False
+clean paperboard folders,1,True
+clean paperboard tubes,1,True
+clean paperboard sleeves,1,True
+clean paperboard inserts,1,True
+clean paperboard labels,1,True
+clean paperboard tags,1,True
+clean paperboard boxes,1,True
+clean paperboard sheets,1,True
+clean paperboard bags,1,True
+clean paperboard mailing tubes,1,False
+clean paperboard covers,1,True
+clean paperboard wraps,1,True
+clean paperboard reels,1,True
+steel container,1,False
+plastic pet bottle,1,False
+milk carton,1,False
+old notebook,1,False
+steel spoon,1,False
+egg carton (paper),1,False
+old textbooks,1,False
+tin can,1,False
+brown paper bag,1,False
+aluminium tray (clean),1,False
+old calendar,1,False
+steel bowl,1,False
+plastic cooking oil bottle,1,False
+metal biscuit tin,1,False
+hdpe milk bottle,1,False
+old exam papers,1,False
+glass perfume bottle,1,False
+used tissue,0,False
+dirty paper towel,0,False
+broken ceramic plate,0,False
+drinking glass,0,False
+disposable diaper,0,False
+sanitary pad,0,False
+toothbrush,0,False
+toothpaste tube,0,False
+chips packet,0,False
+chocolate wrapper,0,False
+carbon paper,0,False
+thermal receipt,0,False
+laminated paper,0,False
+wax-coated paper,0,True
+cigarette butt,0,False
+used cotton bud,0,False
+disposable gloves,0,False
+face mask,0,False
+soiled aluminium foil,0,False
+food scraps,0,False
+vegetable peels,0,False
+fruit peels,0,False
+eggshells,0,False
+tea leaves,0,False
+coffee grounds,0,False
+food-soiled paper plate,0,False
+greasy pizza box,0,False
+thermocol food tray,0,False
+plastic cling film,0,False
+plastic sachet,0,False
+bubble wrap,0,False
+rubber slipper,0,False
+sponge,0,False
+light bulb,0,False
+fluorescent tube,0,False
+mirror glass,0,False
+window glass,0,False
+ceramic mug,0,False
+porcelain bowl,0,False
+bandage,0,False
+used cooking oil,0,False
+paint-soaked cloth,0,False
+disposable cutlery,0,False
+garden hose,0,False
+wallpaper,0,False
+multi-layer snack packet,0,False
+mixed-material packaging,0,False
+soiled takeaway container,0,False
+razor blade,0,False
+disposable mask,0,False
+used sanitary products,0,False
+used disposable plate,0,False
+greasy cardboard,0,False
+used paper napkin,0,False
+plastic food wrapper,0,False
+contaminated plastic bag,0,False
+broken ceramic tile,0,False
+broken mirror,0,False
+used facial tissue,0,False
+used toilet paper,0,False
+used dental floss,0,False
+disposable toothbrush,0,False
+plastic-coated fabric,0,True
+oil-stained paper,0,False
+wet food-contaminated cardboard,0,False
+disposable shoe cover,0,False
+foam packaging,0,False
+laminated cardboard,0,False
+plastic blister packaging,0,False
+used chewing gum,0,False
+hair clippings,0,False
+vacuum cleaner dust,0,False
+broken rubber toy,0,False
+synthetic leather scraps,0,False
+pvc flooring scraps,0,False
+used adhesive tape,0,False
+used paintbrush,0,False
+paint-contaminated plastic,0,False
+broken porcelain,0,False
+broken drinking tumbler,0,False
+window mirror,0,False
+disposable shower cap,0,False
+plastic toothbrush holder,0,False
+dirty plastic container,0,False
+plastic food packaging with residue,0,False
+plastic straws (where not accepted),0,False
+disposable plastic stirrer,0,False
+mixed plastic scraps,0,False
+metal-plastic composite packaging,0,False
+used electrical tape,0,False
+ceramic electrical insulator,0,False
+broken glass cookware,0,False
+rusted contaminated metal,0,False
+used steel wool,0,False
+oil-soaked cloth,0,False
+chemical-contaminated container,0,False
+medical waste,0,False
+used syringe,0,False
+electronic waste mixed with batteries,0,False
+asbestos sheet,0,False
+fibreglass insulation,0,False
+greasy newspaper,0,False
+carbonless copy paper,0,False
+glitter-coated paper,0,False
+plastic-laminated chart,0,True
+wet mouldy notebook,0,False
+waxed food wrapper,0,False
+foil-lined paper wrapper,0,False
+food-stained paperboard,0,False
+thermocol separator,0,False
+plastic-coated paper tube,0,False
+padded plastic envelope,0,False
+plastic document sleeve,0,False
+vinyl poster,0,False
+adhesive-backed labels,0,False
+plastic-coated manual,0,True
+used tissue box with contamination,0,False
+medicine blister strip,0,False
+shoe box with foam and mixed materials,0,False
+laminated toy packaging,0,False
+greasy disposable food tray,0,False
+grease-soaked takeaway bag,0,False
+oil-soaked plastic container,0,False
+mixed-material cosmetic tube,0,False
+multilayer cosmetic sachet,0,False
+contaminated hair-colour sachet,0,False
+contaminated yoghurt cup,0,False
+plastic-coated disposable bowl,0,False
+thermocol ice-cream container,0,False
+black plastic food tray (where not accepted),0,False
+chemical-contaminated bottle,0,False
+disposable laminated food box,0,False
+plastic seedling bag (where not accepted),0,False
+broken mixed-material toy,0,False
+plastic-coated wire basket,0,False
+pvc garden pipe with fittings,0,False
+small mixed plastic fragments,0,False
+contaminated plastic caps,0,False
+foil-plastic pouch,0,False
+chemical residue drum,0,False
+mixed-material drum,0,False
+composite plastic pallet,0,False
+coloured mixed plastic packaging,0,False
+greasy takeaway container,0,False
+broken laminated glass,0,False
+ceramic-coated glass,0,False
+heat-resistant glass cookware,0,False
+crystal glass,0,False
+mirror glass fragments,0,False
+perfume bottle with mixed components,0,False
+candle wax-contaminated jar,0,False
+ceramic spice container,0,False
+pyrex dish,0,False
+glass with metal-plastic bonded parts,0,False
+glass window pane,0,False
+glass fibre material,0,False
+chemical-contaminated laboratory glass,0,False
+aluminium-plastic laminate,0,False
+grease-contaminated baking tray,0,False
+aluminium foil with food residue,0,False
+aerosol can with contents,0,False
+pressurised gas cylinder,0,False
+iron mixed with concrete,0,False
+copper wire with insulation,0,False
+brass mixed with plastic,0,False
+stainless steel with bonded plastic,0,False
+metal container with chemical residue,0,False
+metal-plastic composite handle,0,False
+metal-coated particleboard,0,True
+oily metal chain,0,False
+composite window frame,0,False
+copper-coated plastic sheet,0,False
+chemical-contaminated valve,0,False
+painted contaminated fasteners,0,False
+concrete-reinforced metal scrap,0,False
+mixed-material radiator,0,False
+insulated mixed electrical cable,0,False
+gas-filled canister,0,False
+plastic-lined damaged lunch box,0,False
+non-stick cookware with mixed coatings,0,False
+rusted contaminated utensil,0,False
+vacuum-insulated bottle with inseparable parts,0,False
+wet cardboard carton,0,False
+newspaper contaminated with oil,0,False
+plastic-window envelope (where not accepted),0,False
+foil-lined paperboard tube,0,False
+plastic-coated wrapping sheet,0,False
+bubble-lined envelope,0,False
+food-contaminated cardboard partition,0,False
+chemical-soaked corrugated sheet,0,False
+metallic-coated gift wrap,0,False
+thermal adhesive labels,0,False
+plastic-coated calendar sheets,0,False
+wet contaminated paper bags,0,False
+plastic-coated folders,0,True
+laminated brochures,0,False
+vinyl banners,0,False
+spiral notebooks with mixed components,0,False
+shredded mixed-material documents,0,False
+foam-filled packaging inserts,0,False
+wax-coated dividers,0,True
+composite foil tubes,0,False
+liquid cartons not accepted locally,0,False
+plastic-lined sleeves,0,True
+waterproof plastic envelopes,0,False
+plastic-coated tags,0,True
+thermocol packaging,0,False
+food-stained cardboard boxes,0,False
+plastic-coated trays,0,True
+waxed paper containers,0,False
+adhesive-coated wrapping,0,True
+foam separators,0,False
+plastic composite reels,0,False
+wet and greasy shopping bags,0,False
+chemical-contaminated sacks,0,False
+laminated cardboard displays,0,False
+plastic-coated document folders,0,False
+metal-lined tubes,0,True
+plastic-lined cartons,0,True
+foil-lined packaging,0,True
+greasy sleeves,0,False
+plastic-coated inserts,0,True
+synthetic labels,0,False
+waterproof plastic tags,0,False
+glitter-coated boxes,0,False
+resin-coated sheets,0,True
+contaminated dividers,0,False
+food-soiled trays,0,False
+plastic-lined bags,0,True
+chemical-contaminated containers,0,False
+composite mailing tubes,0,False
+wax-coated cartons,0,True
+laminated folders,0,False
+plastic-coated covers,0,True
+aluminium-lined wraps,0,False
+grease-contaminated separators,0,False
+adhesive-contaminated reels,0,False
+foil-coated sleeves,0,True
+pvc-coated sheets,0,True
+foam-laminated inserts,0,False
+foil-coated labels,0,True
+adhesive-heavy tags,0,False
+plastic-lined trays,0,True
+wax-coated bags,0,True
+greasy containers,0,False
+plastic-coated tubes,0,True
+chemical-coated cartons,0,False
+oil-contaminated boxes,0,False
+wet mouldy packaging,0,False
+metal-bound folders,0,False
+cloth-laminated covers,0,True
+wax-coated wraps,0,True
+plastic-laminated separators,0,True
+contaminated reels,0,False
+laminated sleeves,0,False
+greasy sheets,0,False
+wax-coated inserts,0,True
+plastic-laminated labels,0,True
+metal-laminated tags,0,True
+wax-coated trays,0,True
+foil-lined bags,0,True
+plastic-laminated containers,0,True
+foil-lined tubes,0,True
+greasy cartons,0,False
+resin-coated packaging,0,True
+foil-laminated folders,0,True
+adhesive-laminated covers,0,True
+plastic-laminated wraps,0,True
+wax-coated separators,0,True
+plastic-coated reels,0,True
+resin-coated sleeves,0,True
+foil-laminated sheets,0,True
+adhesive-laminated inserts,0,True
+resin-coated labels,0,True
+plastic-laminated tags,0,True
+foil-lined trays,0,True
+plastic-coated bags,0,True
+wax-lined containers,0,True
+resin-coated tubes,0,True
+foil-coated cartons,0,True
+adhesive-coated packaging,0,True
+resin-coated folders,0,True
+foil-coated covers,0,True
+adhesive-coated wraps,0,True
+resin-coated separators,0,True
+foil-coated reels,0,True
+adhesive-coated sleeves,0,True
+plastic-coated sheets,0,True
+resin-coated inserts,0,True
+wax-coated labels,0,True
+foil-coated tags,0,True
+resin-coated trays,0,True
+adhesive-coated bags,0,True
+foil-coated containers,0,True
+wax-coated tubes,0,True
+resin-coated cartons,0,True
+plastic-coated packaging,0,True
+wax-coated folders,0,True
+resin-coated covers,0,True
+foil-coated wraps,0,True
+adhesive-coated separators,0,True
+wax-coated reels,0,True
+plastic-coated sleeves,0,True
+wax-coated sheets,0,True
+foil-coated inserts,0,True
+adhesive-coated labels,0,True
+resin-coated tags,0,True
+resin-coated bags,0,True
+adhesive-coated containers,0,True
+adhesive-coated cartons,0,True
+wax-coated packaging,0,True
+wax-coated covers,0,True
+resin-coated wraps,0,True
+foil-coated separators,0,True
+adhesive-coated reels,0,True
+wax-coated sleeves,0,True
+adhesive-coated sheets,0,True
+wax-coated tags,0,True
+adhesive-coated trays,0,True
+foil-coated bags,0,True
+resin-coated containers,0,True
+adhesive-coated tubes,0,True
+plastic-coated cartons,0,True
+foil-coated packaging,0,True
+adhesive-coated folders,0,True
+plastic-coated separators,0,True
+resin-coated reels,0,True
+plastic-coated labels,0,True
+adhesive-coated tags,0,True
+foil-coated trays,0,True
+wax-coated containers,0,True
+foil-coated tubes,0,True
+foil-coated folders,0,True
+adhesive-coated covers,0,True
+plastic-coated wraps,0,True
+foil-coated sheets,0,True
+adhesive-coated inserts,0,True
+plastic-coated containers,0,True
+foil-lined cartons,0,True
+adhesive-laminated packaging,0,True
+plastic-laminated folders,0,True
+wax-laminated covers,0,True
+resin-laminated wraps,0,True
+foil-laminated separators,0,True
+plastic-laminated reels,0,True
+wax-laminated sleeves,0,True
+adhesive-laminated sheets,0,True
+plastic-laminated inserts,0,True
+wax-laminated labels,0,True
+resin-laminated tags,0,True
+adhesive-laminated trays,0,True
+wax-laminated bags,0,True
+resin-laminated containers,0,True
+adhesive-laminated tubes,0,True
+plastic-laminated cartons,0,True
+wax-laminated packaging,0,True
+resin-laminated folders,0,True
+foil-laminated covers,0,True
+adhesive-laminated wraps,0,True
+wax-laminated reels,0,True
+adhesive-laminated sleeves,0,True
+plastic-laminated sheets,0,True
+resin-laminated inserts,0,True
+foil-laminated labels,0,True
+wax-laminated tags,0,True
+resin-laminated trays,0,True
+plastic-laminated bags,0,True
+foil-laminated containers,0,True
+wax-laminated tubes,0,True
+resin-laminated cartons,0,True
+plastic-laminated packaging,0,True
+wax-laminated folders,0,True
+resin-laminated covers,0,True
+foil-laminated wraps,0,True
+adhesive-laminated separators,0,True
+resin-laminated reels,0,True
+plastic-laminated sleeves,0,True
+wax-laminated sheets,0,True
+foil-laminated inserts,0,True
+adhesive-laminated labels,0,True
+plastic-laminated trays,0,True
+adhesive-laminated containers,0,True
+plastic-laminated tubes,0,True
+adhesive-laminated cartons,0,True
+foil-laminated packaging,0,True
+adhesive-laminated folders,0,True
+plastic-laminated covers,0,True
+wax-laminated wraps,0,True
+resin-laminated separators,0,True
+foil-laminated reels,0,True
+wax-laminated inserts,0,True
+resin-laminated labels,0,True
+foil-laminated tags,0,True
+resin-laminated bags,0,True
+foil-laminated tubes,0,True
+wax-laminated cartons,0,True
+foil-laminated sleeves,0,True
+foil-laminated bags,0,True
+resin-laminated packaging,0,True
+wax-laminated separators,0,True
+foil-laminated trays,0,True
+foil-laminated cartons,0,True
+resin-laminated sheets,0,True
+adhesive-laminated tags,0,True
+wax-laminated trays,0,True
+adhesive-laminated bags,0,True
+wax-laminated containers,0,True
+resin-laminated tubes,0,True
+adhesive-laminated reels,0,True
+resin-laminated sleeves,0,True
+used tissue paper,0,False
+diaper,0,False
+ceramic cup,0,False
+chip packet,0,False
+sanitary napkin,0,False
+cotton swab,0,False
+disposable razor,0,False
+used bandage,0,False
+laminated plastic wrapper,0,False
+medical mask,0,False
+plastic straw,0,False
+thermocol packing,0,False
+used paper towel,0,False
+food-contaminated plastic,0,False
+wet tissue,0,False
+broken fluorescent bulb,0,False
+food-soiled aluminium foil,0,False
+plastic toothbrush,0,False
+paint-contaminated container,0,False
+multilayer snack packet,0,False
+broken drinking glass,0,False
+rubber gloves,0,False
+thermal receipt paper,0,False
+disposable paper cup (plastic-lined),0,False
+plastic cutlery,0,False
+used cotton pad,0,False
+used kitchen sponge,0,False

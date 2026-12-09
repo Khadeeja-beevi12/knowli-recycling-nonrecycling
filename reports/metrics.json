@@ -1,0 +1,11 @@
+{
+  "rows_in_excel": 4176,
+  "unique_items_after_cleaning": 681,
+  "recyclable": 244,
+  "non_recyclable": 437,
+  "filler_items": 202,
+  "natural_items": 479,
+  "holdout_accuracy": 0.956,
+  "holdout_f1": 0.941,
+  "holdout_accuracy_natural_items_only": 0.936
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recycle or Not? | Knowli</title>
+<style>
+:root{--g:#1f9d55;--gd:#157a40;--bg:#f1faf4;--ink:#16322a;--mut:#5b7a6c;--red:#d64545;--line:#d4eadb}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#1f9d55,#0f6b3a);color:#fff;padding:22px 16px 0;text-align:center}
+header h1{margin:0;font-size:1.6rem}header p{margin:4px 0 14px;opacity:.9}
+nav{display:flex;gap:6px;justify-content:center}
+nav button{border:0;background:rgba(255,255,255,.18);color:#fff;padding:12px 18px;border-radius:12px 12px 0 0;font-size:1rem;cursor:pointer}
+nav button.on{background:var(--bg);color:var(--gd);font-weight:700}
+main{max-width:860px;margin:auto;padding:18px 14px 50px}section{display:none}section.on{display:block}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+h2{margin:0 0 8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.yes{border-left:6px solid var(--g)}.no{border-left:6px solid var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.chip{display:inline-block;background:#e6f6ec;color:var(--gd);border-radius:20px;padding:4px 11px;margin:3px;font-size:.88rem}
+.chip.n{background:#fde9e9;color:#a52f2f}button.chip{border:0;cursor:pointer}
+.row{display:flex;gap:8px}input{flex:1;padding:14px;border:2px solid var(--line);border-radius:12px;font-size:1.05rem}
+.btn{background:var(--g);color:#fff;border:0;border-radius:12px;padding:12px 20px;font-size:1rem;cursor:pointer}
+.btn:hover{background:var(--gd)}.btn.alt{background:#fff;color:var(--gd);border:2px solid var(--g)}
+.verdict{font-size:1.6rem;font-weight:800;margin:0}.bar{height:10px;background:#e4efe8;border-radius:6px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--g)}.mut{color:var(--mut)}ul{padding-left:20px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.opts .btn{padding:16px;font-size:1.05rem}
+.q{font-size:1.7rem;font-weight:800;text-align:center;margin:14px 0}.fb{margin-top:12px;padding:12px;border-radius:12px}
+.fb.ok{background:#e6f6ec}.fb.bad{background:#fde9e9}.score{font-size:3rem;font-weight:800;text-align:center;color:var(--gd)}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>♻️ Recycle or Not?</h1><p>Learn, check any material, then test yourself</p>
+<nav><button data-t="about" class="on">1 · About</button><button data-t="check">2 · Check</button><button data-t="quiz">3 · Quiz</button></nav></header>
+<main>
+<section id="about" class="on"></section>
+<section id="check">
+ <div class="card"><h2>Check any material</h2><p class="mut">Type an item, e.g. “glass jar” or “greasy pizza box”.</p>
+  <div class="row"><input id="q" placeholder="Type a material..." maxlength="80" autocomplete="off"><button class="btn" id="go">Check</button></div>
+  <div id="ex" style="margin-top:10px"></div></div>
+ <div id="res"></div>
+</section>
+<section id="quiz"><div class="card" id="qbox"></div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),api=(p,o)=>fetch('/api'+p,o).then(r=>r.json()),
+post=(p,b)=>api(p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),
+esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('nav button,section').forEach(e=>e.classList.remove('on'));
+ b.classList.add('on');$('#'+b.dataset.t).classList.add('on');if(b.dataset.t==='quiz'&&!Q.list.length)startQuiz()});
+const chips=(a,c='')=>a.map(x=>`<span class="chip ${c}">${esc(x)}</span>`).join('');
+async function init(){
+ const i=await api('/info');
+ $('#about').innerHTML=`<div class="two"><div class="card yes"><h2>♻️ Recyclable</h2><p>${i.recyclable}</p></div>
+ <div class="card no"><h2>🚫 Non-recyclable</h2><p>${i.non_recyclable}</p></div></div>
+ <div class="card"><h2>Golden rules</h2><ul>${i.rules.map(r=>`<li>${r}</li>`).join('')}</ul>
+ <p>${i.three_rs.map(r=>`<span class="chip">${r}</span>`).join('')}</p></div>
+ <div class="grid">${i.categories.map(c=>`<div class="card"><h2>${c.icon} ${c.name}</h2>
+ ${c.yes.length?`<b>✅ Yes</b><br>${chips(c.yes)}<br>`:''}<b>❌ No</b><br>${chips(c.no,'n')}</div>`).join('')}</div>
+ <p class="mut" style="text-align:center">AI trained on ${i.stats.unique_items_after_cleaning} cleaned items · holdout accuracy ${(i.stats.holdout_accuracy*100).toFixed(0)}%</p>
+ <p style="text-align:center"><button class="btn" onclick="document.querySelector('[data-t=check]').click()">Check a material →</button></p>`;
+ $('#ex').innerHTML=i.examples.map(e=>`<button class="chip" onclick="$('#q').value='${e}';check()">${e}</button>`).join('');
+}
+async function check(){
+ const t=$('#q').value.trim();if(!t)return;
+ const r=await post('/predict',{text:t});
+ if(r.error){$('#res').innerHTML=`<div class="card no">${esc(r.error)}</div>`;return}
+ const ok=r.recyclable;
+ $('#res').innerHTML=`<div class="card ${ok?'yes':'no'}"><p class="verdict" style="color:${ok?'var(--gd)':'var(--red)'}">${ok?'♻️ Recyclable':'🚫 Non-recyclable'}</p>
+ <p class="mut">“${esc(r.item)}” · ${(r.confidence*100).toFixed(0)}% sure${r.source==='dataset'?' (found in dataset)':''}</p>
+ <div class="bar"><i style="width:${r.confidence*100}%;background:${ok?'var(--g)':'var(--red)'}"></i></div>
+ ${r.unsure?'<p>🤔 I am not very sure. Check your local rules.</p>':''}
+ <p><b>Material:</b> ${r.material}<br><b>Put it in:</b> ${r.bin}</p><p>💡 ${r.tip}</p>
+ ${r.reasons.length?`<b>Why?</b><ul>${r.reasons.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`;
+}
+$('#go').onclick=check;
+$('#q').addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); check(); } });
+const Q={list:[],i:0,score:0};
+async function startQuiz(){Q.list=(await api('/quiz?n=10')).questions;Q.i=0;Q.score=0;show()}
+function show(){
+ if(Q.i>=Q.list.length){const p=Q.score/Q.list.length;
+  $('#qbox').innerHTML=`<h2 style="text-align:center">Quiz finished!</h2><div class="score">${Q.score} / ${Q.list.length}</div>
+  <p style="text-align:center">${p>=.8?'🌟 Recycling hero!':p>=.5?'👍 Good job, keep learning!':'🌱 Read the About page and try again!'}</p>
+  <p style="text-align:center"><button class="btn" onclick="startQuiz()">Play again</button></p>`;return}
+ const q=Q.list[Q.i];
+ $('#qbox').innerHTML=`<p class="mut">Question ${Q.i+1} of ${Q.list.length} · Score ${Q.score}</p><div class="bar"><i style="width:${Q.i/Q.list.length*100}%"></i></div>
+ <div class="q">Is “${esc(q.item)}” recyclable?</div><div class="opts"><button class="btn" id="y">♻️ Recyclable</button>
+ <button class="btn alt" id="n">🚫 Not recyclable</button></div><div id="fb"></div>`;
+ $('#y').onclick=()=>ans(true);$('#n').onclick=()=>ans(false);
+}
+async function ans(a){
+ const r=await post('/quiz/check',{id:Q.list[Q.i].id,answer:a});
+ document.querySelectorAll('.opts button').forEach(b=>b.disabled=true);if(r.correct)Q.score++;
+ $('#fb').innerHTML=`<div class="fb ${r.correct?'ok':'bad'}"><b>${r.correct?'✅ Correct!':'❌ Not quite.'}</b> It is ${r.answer?'recyclable':'non-recyclable'}.<br>${r.tip}</div>
+ <p style="text-align:right"><button class="btn" onclick="Q.i++;show()">${Q.i+1>=Q.list.length?'See score':'Next →'}</button></p>`;
+}
+init();
+</script></body></html>
